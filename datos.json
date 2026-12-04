@@ -1,12 +1,12 @@
 {
   "bayer": {
-    "precio": 54.84,
+    "precio": 55.08,
     "moneda": "EUR",
-    "variacion": 0,
-    "variacionPct": 0,
-    "apertura": 54.6,
-    "momento": "2026-12-03T20:56:18Z",
-    "estado": "Retail Early/Late",
+    "variacion": 0.5,
+    "variacionPct": 0.92,
+    "apertura": 55.34,
+    "momento": "2026-12-04T10:43:57Z",
+    "estado": "Continuous Trading",
     "fuente": "Xetra"
   },
   "bayerObsoleto": false,
@@ -49,19 +49,19 @@
   "ciberObsoleto": true,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "02/12/2026 02:00",
+    "generado": "04/12/2026 11:00",
     "total": 32,
     "goa": {
       "min": 1.549,
-      "media": 1.689,
-      "max": 1.849,
+      "media": 1.683,
+      "max": 1.855,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
       "estaciones": 32
     },
     "g95": {
       "min": 1.289,
-      "media": 1.438,
+      "media": 1.437,
       "max": 1.594,
       "rotulo": "ALCAMPO",
       "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
@@ -69,14 +69,14 @@
     },
     "adblue": {
       "min": 0.699,
-      "media": 0.994,
-      "max": 1.42,
+      "media": 0.992,
+      "max": 1.45,
       "rotulo": "LAVAPLUS",
       "direccion": "AVENIDA AJALVIR, 3",
       "estaciones": 7
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": true,
-  "actualizado": "2026-12-03T21:59:19.402Z"
+  "carburantesObsoleto": false,
+  "actualizado": "2026-12-04T10:59:25.631Z"
 }
