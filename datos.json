@@ -1,12 +1,12 @@
 {
   "bayer": {
-    "precio": 54.3,
+    "precio": 54.26,
     "moneda": "EUR",
     "variacion": -0.52,
     "variacionPct": -0.95,
     "apertura": 54.84,
-    "momento": "2026-12-08T16:35:13Z",
-    "estado": "Closing Auction / Vwap Crossing",
+    "momento": "2026-12-08T20:10:12Z",
+    "estado": "Retail Early/Late",
     "fuente": "Xetra"
   },
   "bayerObsoleto": false,
@@ -49,7 +49,7 @@
   "ciberObsoleto": true,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "08/12/2026 06:00",
+    "generado": "09/12/2026 03:00",
     "total": 32,
     "goa": {
       "min": 1.549,
@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": true,
-  "actualizado": "2026-12-08T16:51:09.234Z"
+  "carburantesObsoleto": false,
+  "actualizado": "2026-12-09T02:17:18.236Z"
 }
