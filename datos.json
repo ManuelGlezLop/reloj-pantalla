@@ -49,34 +49,34 @@
   "ciberObsoleto": true,
   "carburantes": {
     "municipio": "Alcalá de Henares",
-    "generado": "19/12/2026 01:00",
-    "total": 32,
+    "generado": "19/12/2026 20:00",
+    "total": 13,
     "goa": {
       "min": 1.499,
-      "media": 1.592,
+      "media": 1.638,
       "max": 1.749,
-      "rotulo": "ALCAMPO",
-      "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
-      "estaciones": 32
+      "rotulo": "BALLENOIL",
+      "direccion": "CARRETERA DAGANZO KM. 5",
+      "estaciones": 13
     },
     "g95": {
       "min": 1.279,
-      "media": 1.386,
-      "max": 1.535,
-      "rotulo": "ALCAMPO",
-      "direccion": "C.C. LA DEHESA, AUTOVIA MADRID-BARCELONA km 34,0",
-      "estaciones": 32
+      "media": 1.441,
+      "max": 1.545,
+      "rotulo": "BALLENOIL",
+      "direccion": "CARRETERA DAGANZO KM. 5",
+      "estaciones": 13
     },
     "adblue": {
-      "min": 0.699,
-      "media": 0.992,
+      "min": 0.949,
+      "media": 1.074,
       "max": 1.45,
-      "rotulo": "LAVAPLUS",
-      "direccion": "AVENIDA AJALVIR, 3",
-      "estaciones": 7
+      "rotulo": "GALP",
+      "direccion": "VÍA VIA COMPLUTENSE ESQ. C/ AVILA, N",
+      "estaciones": 4
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": true,
-  "actualizado": "2026-12-19T15:47:51.910Z"
+  "carburantesObsoleto": false,
+  "actualizado": "2026-12-19T19:30:34.696Z"
 }
