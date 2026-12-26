@@ -77,6 +77,6 @@
     },
     "fuente": "Geoportal de Gasolineras (MITECO)"
   },
-  "carburantesObsoleto": false,
-  "actualizado": "2026-12-26T02:01:54.125Z"
+  "carburantesObsoleto": true,
+  "actualizado": "2026-12-26T08:46:22.969Z"
 }
